@@ -5,6 +5,7 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
 
 // model path
 const MODEL_URL = '/models/test.glb'
+// const MODEL_URL = '/models/workaround.glb'
 
 let renderer: THREE.WebGLRenderer
 let scene: THREE.Scene
